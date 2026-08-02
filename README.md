@@ -1,6 +1,6 @@
 <!-- Profile Picture -->
 <p align="center">
-    <img width="200" src="assets/pfp.jpg">
+    <img width="200" src="assets/19f13cad9f32e79fd5174911a474e289.png">
 </p>
 
 <!-- Introduction -->
