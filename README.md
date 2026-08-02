@@ -9,8 +9,8 @@
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=polarwtf0&color=blue" alt="Profile views">
-  <a href="https://github.com/Aditya664"><img src="https://img.shields.io/github/followers/polarwtf0?label=Follow&amp;style=social" alt="Github"></a>
+  <img src="https://komarev.com/ghpvc/?username=serenityjs-dev&color=blue" alt="Profile views">
+  <a href="https://github.com/Aditya664"><img src="https://img.shields.io/github/followers/serenityjs-dev?label=Follow&amp;style=social" alt="Github"></a>
 </p>
 
 <div size="20px">I'm an iOS & Web developer based in Switzerland, thank you for checking out my GitHub Profile! :smile:</div>
@@ -40,18 +40,18 @@
 <p></p>
 <h2>Skills</h2>
 <p>
-<a href="https://github.com/polarwtf0?tab=repositories&q=&type=&language=javascript&sort="><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"></a>
-<a href="https://github.com/polarwtf0?tab=repositories&q=&type=&language=html&sort="><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"></a>
-<a href="https://github.com/polarwtf0?tab=repositories&q=&type=&language=css&sort="><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"></a>
-<a href="https://github.com/polarwtf0?tab=repositories&q=&type=&language=cpp&sort="><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"></a>
-<a href="https://github.com/polarwtf0?tab=repositories&q=&type=&language=javascript&sort="><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"></a>
-<a href="https://github.com/polarwtf0?tab=repositories&q=&type=&language=markdown&sort="><img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown"></a>
+<a href="https://github.com/serenityjs-dev?tab=repositories&q=&type=&language=javascript&sort="><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"></a>
+<a href="https://github.com/serenityjs-dev?tab=repositories&q=&type=&language=html&sort="><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"></a>
+<a href="https://github.com/serenityjs-dev?tab=repositories&q=&type=&language=css&sort="><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"></a>
+<a href="https://github.com/serenityjs-dev?tab=repositories&q=&type=&language=cpp&sort="><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"></a>
+<a href="https://github.com/serenityjs-dev?tab=repositories&q=&type=&language=javascript&sort="><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"></a>
+<a href="https://github.com/serenityjs-dev?tab=repositories&q=&type=&language=markdown&sort="><img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown"></a>
 </p>
 
 <h2>Socials & Support</h2>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/polarwtf0)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/polarwtf0)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1518106614719189092)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/serenityjs-dev)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/serenityjs)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1140324142634238002)
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G1U123MEEI)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/serenityjs)
