@@ -21,19 +21,19 @@
 
 <ul style="list-style-type: none; padding-left: 0; margin: 0;">
   <li>
-    <img src="assets/briefcase-business.svg" width="18" height="18" align="absmiddle"> I'm currently working on <b>Code Duels</b>
+    I'm currently working on <b>Code Duels</b>
   </li>
   <li>
-    <img src="assets/book-open-text.svg" width="18" height="18" align="absmiddle"> I'm currently learning <b>Git & Node.JS</b>
+    I'm currently learning <b>Git & Node.JS</b>
   </li>
   <li>
-    <img src="assets/users.svg" width="18" height="18" align="absmiddle"> I'm looking to collaborate on projects
+   I'm looking to collaborate on projects
   </li>
   <li>
-    <img src="assets/mail-question-mark.svg" width="18" height="18" align="absmiddle"> Ask me about <b>Node.JS</b> and <b>HTML</b>
+    Ask me about <b>Node.JS</b> and <b>HTML</b>
   </li>
   <li>
-    <img src="assets/balloon.svg" width="18" height="18" align="absmiddle"> <b>Fun fact:</b> I actually code on my phone.
+    <b>Fun fact:</b> I actually code on my phone.
   </li>
 </ul>
 
